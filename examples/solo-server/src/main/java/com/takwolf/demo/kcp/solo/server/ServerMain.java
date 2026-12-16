@@ -13,7 +13,7 @@ import java.net.SocketTimeoutException;
 import java.nio.charset.StandardCharsets;
 
 @Slf4j
-public final class Main {
+public final class ServerMain {
     static void main() throws IOException {
         try (DatagramSocket socket = new DatagramSocket(CommonConfig.SERVER_ADDRESS.getPort())) {
             socket.setSoTimeout(CommonConfig.UPDATE_INTERVAL_MILLIS);

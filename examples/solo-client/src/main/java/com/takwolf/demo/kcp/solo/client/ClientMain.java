@@ -17,7 +17,7 @@ import java.util.concurrent.ArrayBlockingQueue;
 import java.util.concurrent.BlockingQueue;
 
 @Slf4j
-public final class Main {
+public final class ClientMain {
     static void main() throws IOException {
         try (DatagramSocket socket = new DatagramSocket()) {
             socket.connect(CommonConfig.SERVER_ADDRESS);

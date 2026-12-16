@@ -1,4 +1,4 @@
-package com.takwolf.demo.kcp.netty.server;
+package com.takwolf.demo.kcp.netty.server.handler;
 
 import io.netty.buffer.ByteBuf;
 import io.netty.buffer.Unpooled;

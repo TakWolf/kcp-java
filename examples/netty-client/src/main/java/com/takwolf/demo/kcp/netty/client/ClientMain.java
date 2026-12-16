@@ -1,5 +1,6 @@
 package com.takwolf.demo.kcp.netty.client;
 
+import com.takwolf.demo.kcp.netty.client.handler.ClientHandler;
 import io.netty.bootstrap.Bootstrap;
 import io.netty.buffer.ByteBuf;
 import io.netty.buffer.Unpooled;
@@ -24,7 +25,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.Objects;
 
 @Slf4j
-public final class Main {
+public final class ClientMain {
     private static final InetSocketAddress SERVER_ADDRESS = new InetSocketAddress("127.0.0.1", 10000);
 
     static void main() throws InterruptedException {
